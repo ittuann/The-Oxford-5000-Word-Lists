@@ -50,13 +50,13 @@ The Oxford Phrasal Academic Lexicon (OPAL), also known as the Oxford Academic Li
 
 - [OPAL Written Words TXT (Sorted)](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL%20Written%20Words%20Sorted.txt)
 - [OPAL Written Words TXT](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL%20Written%20Words.txt)
-- [OPAL Written Words PDF](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL_Written%20single%20words.pdf)
+- [OPAL Written Words PDF](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL_written%20single%20words.pdf)
 
 ---
 
 - [OPAL Spoken Words TXT (Sorted)](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL%20Spoken%20Words%20Sorted.txt)
 - [OPAL Spoken Words TXT](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL%20Spoken%20Words.txt)
-- [OPAL Spoken Words PDF](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL_Spoken%20single%20words.pdf)
+- [OPAL Spoken Words PDF](https://github.com/ittuann/The-Oxford-5000-Word-Lists/blob/main/OPAL_spoken%20single%20words.pdf)
 
 ## Notes
 
