@@ -1,4 +1,5 @@
 a
+an
 abandon
 ability
 able
@@ -39,7 +40,6 @@ account
 accountability
 accountable
 accountant
-accounting
 accumulate
 accumulation
 accuracy
@@ -197,7 +197,6 @@ and
 angel
 anger
 angle
-angrily
 angry
 animal
 animation
@@ -743,7 +742,6 @@ classify
 classroom
 clause
 clean
-cleaning
 clear
 clearly
 clerk
@@ -1319,7 +1317,6 @@ discussion
 disease
 dish
 dishonest
-disk
 dislike
 dismiss
 dismissal
@@ -1751,7 +1748,6 @@ federal
 fee
 feed
 feedback
-feeding
 feel
 feeling
 fellow
@@ -2321,7 +2317,6 @@ innocent
 innovation
 innovative
 input
-inquiry
 insect
 insert
 insertion
@@ -3414,7 +3409,7 @@ problem
 problematic
 procedure
 proceed
-proceeding
+proceedings
 proceeds
 process
 processing

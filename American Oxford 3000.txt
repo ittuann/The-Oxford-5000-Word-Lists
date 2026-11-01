@@ -1,4 +1,5 @@
 a
+an
 abandon
 ability
 able
@@ -1771,7 +1772,7 @@ occasion
 occasionally
 occur
 ocean
-o
+o'clock
 october
 odd
 of

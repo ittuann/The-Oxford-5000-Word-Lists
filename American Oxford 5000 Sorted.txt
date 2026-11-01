@@ -24,6 +24,7 @@ all
 have
 new
 more
+an
 we
 will
 home
@@ -87,11 +88,9 @@ price
 date
 back
 top
-top
 people
 list
 name
-just
 just
 over
 state
@@ -134,7 +133,6 @@ software
 then
 good
 video
-well
 well
 where
 info
@@ -217,7 +215,6 @@ long
 based
 code
 show
-o
 even
 black
 check
@@ -254,7 +251,6 @@ network
 down
 computer
 three
-total
 total
 place
 end
@@ -319,7 +315,6 @@ money
 quality
 every
 listing
-content
 content
 country
 private
@@ -399,10 +394,8 @@ hot
 cost
 movie
 march
-march
 september
 better
-say
 say
 july
 medical
@@ -529,7 +522,6 @@ energy
 run
 delivery
 net
-net
 popular
 term
 film
@@ -619,7 +611,6 @@ update
 ever
 early
 sound
-sound
 resource
 present
 either
@@ -641,7 +632,6 @@ true
 else
 mark
 third
-rock
 rock
 reading
 bad
@@ -838,7 +828,6 @@ jewelry
 according
 clothing
 particular
-fine
 fine
 hour
 gas
@@ -1090,7 +1079,6 @@ ring
 grade
 mountain
 pop
-pop
 filter
 vehicle
 consider
@@ -1282,7 +1270,6 @@ nation
 piece
 sheet
 firm
-firm
 seven
 species
 jump
@@ -1333,7 +1320,6 @@ difficult
 scientific
 satellite
 fit
-fit
 village
 amateur
 pain
@@ -1360,7 +1346,6 @@ recommend
 league
 waste
 minute
-minute
 bus
 dictionary
 cold
@@ -1386,7 +1371,6 @@ breast
 quickly
 religion
 claim
-driving
 driving
 permission
 surgery
@@ -1653,7 +1637,6 @@ intelligence
 route
 broken
 blow
-blow
 battle
 residential
 speak
@@ -1787,7 +1770,6 @@ strength
 proper
 fear
 convention
-principal
 principal
 daughter
 standing
@@ -1981,7 +1963,6 @@ respond
 plain
 exit
 arm
-arm
 launch
 wave
 holy
@@ -2091,7 +2072,6 @@ pilot
 outlet
 continuous
 initiative
-novel
 novel
 pan
 execution
@@ -2808,7 +2788,6 @@ flexibility
 seeker
 wisdom
 shoot
-shoot
 boundary
 elite
 spin
@@ -3341,7 +3320,6 @@ flame
 elderly
 pit
 extraordinary
-spell
 spell
 coordinate
 exclusively
@@ -4958,6 +4936,7 @@ high-profile
 large-scale
 long-standing
 long-term
+o'clock
 old-fashioned
 part-time
 short-term

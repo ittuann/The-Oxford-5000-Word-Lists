@@ -24,6 +24,7 @@ all
 have
 new
 more
+an
 we
 will
 home
@@ -209,7 +210,6 @@ long
 based
 code
 show
-o
 even
 black
 check
@@ -2967,5 +2967,6 @@ fasten
 frighten
 cannot
 long-term
+o'clock
 old-fashioned
 t-shirt

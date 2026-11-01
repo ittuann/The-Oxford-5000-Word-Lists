@@ -21,7 +21,6 @@ accordingly
 accountability
 accountable
 accountant
-accounting
 accumulate
 accumulation
 accuracy
@@ -90,7 +89,6 @@ analyst
 ancestor
 anchor
 angel
-angrily
 animation
 annually
 anonymous
@@ -284,7 +282,6 @@ clarity
 clash
 classification
 classify
-cleaning
 clerk
 cliff
 cling
@@ -740,7 +737,6 @@ fate
 favourable
 feat
 federal
-feeding
 feminist
 fever
 fibre
@@ -1105,7 +1101,6 @@ magnitude
 mainland
 mainstream
 maintenance
-major
 make-up
 making
 mandate
@@ -1395,7 +1390,7 @@ probable
 probe
 problematic
 proceed
-proceeding
+proceedings
 proceeds
 processing
 processor
@@ -1970,7 +1965,6 @@ weird
 welfare
 well
 well-being
-whatever
 whatsoever
 wheat
 whereby

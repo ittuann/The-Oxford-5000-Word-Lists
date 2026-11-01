@@ -1,4 +1,5 @@
 a
+an
 abandon
 ability
 able
@@ -260,7 +261,6 @@ argue
 argument
 arise
 arm
-arm
 armed
 arms
 army
@@ -490,7 +490,6 @@ block
 blog
 blond
 blood
-blow
 blow
 blue
 board
@@ -956,7 +955,6 @@ contempt
 contend
 contender
 content
-content
 contention
 contest
 context
@@ -1401,7 +1399,6 @@ drink
 drive
 driver
 driving
-driving
 drop
 drought
 drown
@@ -1786,7 +1783,6 @@ financial
 find
 finding
 fine
-fine
 finger
 finish
 fire
@@ -1794,13 +1790,11 @@ firearm
 firefighter
 firework
 firm
-firm
 firmly
 first
 fiscal
 fish
 fishing
-fit
 fit
 fitness
 five
@@ -2467,7 +2461,6 @@ junior
 jurisdiction
 jury
 just
-just
 justice
 justification
 justify
@@ -2698,7 +2691,6 @@ many
 map
 marathon
 march
-march
 margin
 marginal
 marine
@@ -2806,7 +2798,6 @@ minister
 ministry
 minor
 minority
-minute
 minute
 miracle
 mirror
@@ -2929,7 +2920,6 @@ nerve
 nervous
 nest
 net
-net
 network
 neutral
 never
@@ -2980,7 +2970,6 @@ notify
 notion
 notorious
 novel
-novel
 novelist
 november
 now
@@ -2994,7 +2983,7 @@ nursery
 nursing
 nut
 nutrition
-o
+o'clock
 obesity
 obey
 object
@@ -3308,7 +3297,6 @@ pond
 pool
 poor
 pop
-pop
 popular
 popularity
 population
@@ -3404,7 +3392,6 @@ primary
 prime
 prince
 princess
-principal
 principal
 principle
 print
@@ -3791,7 +3778,6 @@ robbery
 robot
 robust
 rock
-rock
 rocket
 rod
 role
@@ -3854,7 +3840,6 @@ saturday
 sauce
 save
 saving
-say
 say
 scale
 scan
@@ -3981,7 +3966,6 @@ shock
 shocked
 shocking
 shoe
-shoot
 shoot
 shooting
 shop
@@ -4124,7 +4108,6 @@ sorry
 sort
 soul
 sound
-sound
 soup
 source
 south
@@ -4155,7 +4138,6 @@ speculate
 speculation
 speech
 speed
-spell
 spell
 spelling
 spend
@@ -4554,11 +4536,9 @@ too
 tool
 tooth
 top
-top
 topic
 torture
 toss
-total
 total
 totally
 touch
@@ -4851,7 +4831,6 @@ weight
 weird
 welcome
 welfare
-well
 well
 well-being
 west
